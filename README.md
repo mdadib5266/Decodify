@@ -1,4 +1,4 @@
-# Decodify — Lanterns Below
+# Jumpy — Lanterns Below
 
 **Decodify** is a Phaser 3 + TypeScript platformer about reading the rhythm of a living signal network.
 
